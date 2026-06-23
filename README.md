@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hola, soy Aarón David Paz Canales
 
-<!--
-**aarondpaz/aarondpaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería en Informática en la Universidad Metropolitana de Honduras (UMH).
 
-Here are some ideas to get you started:
+📈 Promedio académico: 93 %.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏅 Becario por excelencia académica y participación en proyectos de robótica.
+
+📺 Actualmente trabajo como Técnico Operador de Televisión en Canal 51.
+
+🖥️ Realicé mi práctica profesional en CEUTEC como Técnico de Mantenimiento.
+
+🎥 Tengo experiencia en instalación de cámaras de seguridad en hospitales, centros comerciales y viviendas.
+
+⚡ Poseo conocimientos de electricidad aplicada.
+
+## 💻 Conocimientos técnicos
+
+- SQL
+- Visual Basic
+- C++
+
+## 🛠️ Herramientas
+
+- Microsoft Word
+- Microsoft Excel
+- Microsoft PowerPoint
+- Arduino
+- Proteus
+- Crocodile
+- Onshape
+- Tinkercad
+- Visual Studio
+
+## 🎯 Objetivos profesionales
+
+- Especializarme en Sistemas Inteligentes.
+- Desarrollarme en Internet de las Cosas (IoT).
+- Aprender Inteligencia Artificial.
+- Fortalecer mis conocimientos en robótica.
+
+🚀 Actualmente estoy construyendo mi portafolio profesional y documentando mis proyectos tecnológicos.
